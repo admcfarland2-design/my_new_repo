@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Antonio McFarland — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Antonio McFarland</h1>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h2>Welcome!</h2>
+        <p>Hi — I'm Antonio McFarland, a data enthusiast building insights with data science.</p>
+        <a class="cta" href="#about">Learn more</a>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About Me</h2>
+      <p>I'm a data scientist (or aspiring data scientist) with experience in extracting insights from raw data, building predictive models, and presenting results clearly. I enjoy working on end-to-end projects that combine data engineering, analysis, and visualization.</p>
+    </section>
+
+    <section id="skills" class="skills container">
+      <h2>Skills</h2>
+      <p>Data Science & related tools:</p>
+      <div class="skills-grid">
+        <span class="skill">Python</span>
+        <span class="skill">Pandas</span>
+        <span class="skill">NumPy</span>
+        <span class="skill">SQL</span>
+        <span class="skill">R</span>
+        <span class="skill">Scikit-learn</span>
+        <span class="skill">TensorFlow</span>
+        <span class="skill">PyTorch</span>
+        <span class="skill">Machine Learning</span>
+        <span class="skill">Deep Learning</span>
+        <span class="skill">Data Visualization</span>
+        <span class="skill">Statistics</span>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <p>Want to work together? Email: <a href="mailto:you@example.com">admcfarland2@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Antonio McFarland</p>
+    </div>
+  </footer>
+
+  <script>
+    // small script to set the current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
